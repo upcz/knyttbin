@@ -15,10 +15,12 @@ games.
 x86_64 binaries for both Linux and Windows are included in the `bin` directory.
 If for whatever reason you wish to build this yourself, you could use `cmake`:
 
-`mkdir build`
-`cd build`
-`cmake ..`
-`cmake --build .`
+```
+mkdir build
+cd build
+cmake ..
+cmake --build .
+```
 
 Or, considering this is a 2-file project, just run:
 
